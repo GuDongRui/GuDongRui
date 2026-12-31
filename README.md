@@ -1,9 +1,12 @@
 # Hi, I'm Dongrui Gu 👋
 
-Software Engineering student at **BDIC** (Beijing University of Technology × University College Dublin).
-Interested in distributed systems, web development and computer graphics.
+**Software Engineering student @ BDIC** (Beijing University of Technology × University College Dublin)  
+北京工业大学 × 都柏林大学（BDIC）软件工程专业本科生，关注分布式系统、Web 应用开发与计算机图形学。
 
-## Projects
+[![GitHub](https://img.shields.io/badge/GitHub-GuDongRui-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/GuDongRui)
+![Location](https://img.shields.io/badge/Location-Beijing%2C%20China-blue?style=flat-square)
+
+## 📌 Selected Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
@@ -11,6 +14,14 @@ Interested in distributed systems, web development and computer graphics.
 | [monopoly-deal-group6](https://github.com/GuDongRui/monopoly-deal-group6) | COMP2008J 软件工程小组项目：Monopoly Deal 桌游 | Java · JavaFX · Maven |
 | SE-knowledge-base | 大三软件工程课程资料与复习知识库（私有，按需开放） | Markdown · PDF |
 
-## Contact
+## 🛠 Tech Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 📫 Contact
 
 - GitHub: [@GuDongRui](https://github.com/GuDongRui)
